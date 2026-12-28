@@ -1,0 +1,105 @@
+@font-face { font-family: Fredoka; src: url(/fonts/fredoka.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
+
+:root {
+  --ink: #2a1c05;
+  --sky: #c2e1ff;
+  --yolk: #ffc93c;
+  --yolk-edge: #e5a514;
+  --kitchen: #2c2163;
+  --tile: #35287a;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { background: var(--ink); color: var(--ink); font: 450 1.1875rem/1.55 Fredoka, "Trebuchet MS", sans-serif; }
+img { display: block; height: auto; }
+h1, h2, h3 { font-weight: 600; line-height: 1; text-wrap: balance; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible { outline: 4px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+.wide { max-width: 72rem; margin-inline: auto; padding-inline: var(--gutter); }
+.defs { position: absolute; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The sign: GOULD in cubes, its diners, and the counter they stand on */
+.sign { background: var(--sky); overflow: hidden; }
+.row { position: relative; z-index: 1; }
+.sign nav { display: flex; justify-content: flex-end; gap: 1.75rem; max-width: 72rem; margin-inline: auto; padding: 1.4rem var(--gutter) 0; font-weight: 550; }
+.sign nav a { padding: .35rem 0; text-decoration: none; }
+.sign nav a:hover { text-decoration: underline; }
+.very, .games { font-weight: 650; font-size: clamp(3.1rem, 11.5vw, 8.25rem); line-height: .8; letter-spacing: -.025em; }
+.very { max-width: 72rem; margin: clamp(1.5rem, 1vw, 2rem) auto 0; padding: 0 var(--gutter) .32em; }
+.row { display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(.55rem, 2.2vw, 1.9rem); max-width: 72rem; margin-inline: auto; padding-inline: var(--gutter); }
+.diner { display: block; padding: 0; border: 0; background: none; font: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.letter { display: block; width: 100%; overflow: visible; position: relative; z-index: 1; pointer-events: none; }
+.letter use { transform-box: fill-box; transform-origin: center; }
+.diner img { position: relative; width: 92%; margin: 9% auto -7%; transform-origin: 50% 92%; }
+.diner:nth-child(2) img { width: 85%; margin-top: 16.5%; }
+.diner:nth-child(3) img { width: 80%; margin-top: 21.8%; }
+.diner:nth-child(4) img { width: 89%; margin-top: 12.2%; }
+.diner:nth-child(5) img { width: 97%; margin-top: 3.7%; }
+@media (hover: hover) { .diner:hover img { transform: scale(1.04, .97); } }
+.diner:active img { transform: scale(1.07, .91); }
+
+.counter { position: relative; background: var(--yolk); border-top: clamp(8px, 1.1vw, 14px) solid #fff6e3; box-shadow: inset 0 5px 0 var(--yolk-edge); }
+.counter .wide { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; padding-block: clamp(1.9rem, 4vw, 3.25rem); }
+.said { max-width: 27rem; text-wrap: balance; min-height: 4.65em; display: flex; align-items: center; font-weight: 500; }
+
+/* Monster Buffet, in the kitchen from the game */
+.buffet { background: var(--kitchen); color: #fff6e3; overflow: hidden;
+  background-size: 320px 128px; background-image: conic-gradient(from 0deg at 50% 50%, transparent 0 25%, var(--tile) 0 50%, transparent 0 75%, var(--tile) 0); }
+.buffet .wide { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 5.5rem); }
+.buffet .words { padding-block: clamp(4rem, 9vw, 7.5rem); }
+.buffet h2 { font-size: clamp(2.9rem, 6.6vw, 5rem); line-height: .94; letter-spacing: -.02em; }
+.buffet h2 span { display: block; margin-bottom: .22em; font-size: .46em; font-weight: 500; letter-spacing: 0; color: var(--yolk); }
+.buffet p { margin-top: 1.1rem; max-width: 33rem; }
+.buffet .lead { margin-top: 1.9rem; font-size: 1.375rem; line-height: 1.45; }
+.buffet .where { margin-top: 2.1rem; font-size: 1.375rem; font-weight: 600; color: var(--yolk); }
+.buffet a:focus-visible { outline-color: var(--yolk); }
+.phones { position: relative; min-height: 34rem; }
+.phones img { position: absolute; width: 50%; border-radius: 22px; border: 7px solid var(--ink); }
+.phones img:first-child { left: 0; top: 4.5rem; z-index: 1; }
+.phones img:last-child { right: -5%; top: 9.5rem; }
+
+/* Sudoku */
+.sudoku { background: #fff; }
+.sudoku .wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(4rem, 9vw, 7.5rem); }
+.sudoku h2 { letter-spacing: -.025em; }
+.sudoku h2 span { display: block; line-height: .98; }
+.sudoku h2 span:nth-child(1) { font-size: clamp(1.6rem, 3.2vw, 2.4rem); font-weight: 500; }
+.sudoku h2 span:nth-child(2) { font-size: clamp(2.2rem, 4.8vw, 3.6rem); font-weight: 550; }
+.sudoku h2 span:nth-child(3) { font-size: clamp(3.1rem, 7.2vw, 5.4rem); }
+.sudoku h2 span:nth-child(4) { font-size: clamp(4.4rem, 11vw, 8.3rem); font-weight: 700; line-height: .9; margin-left: -.03em; }
+.sudoku p { margin-top: 1.6rem; max-width: 30rem; }
+.grid { display: grid; grid-template-columns: repeat(9, 1fr); border: 4px solid var(--ink); border-radius: 8px; overflow: hidden; container-type: inline-size; }
+.grid i { aspect-ratio: 1; display: grid; place-items: center; font-style: normal; font-weight: 550; font-size: 6.4cqw; line-height: 1; border: solid #cfc6b6; border-width: 0 1px 1px 0; }
+.grid i:nth-child(9n) { border-right: 0; }
+.grid i:nth-child(n+73) { border-bottom: 0; }
+.grid i:nth-child(9n+3), .grid i:nth-child(9n+6) { border-right: 3px solid var(--ink); }
+.grid i:nth-child(n+19):nth-child(-n+27), .grid i:nth-child(n+46):nth-child(-n+54) { border-bottom: 3px solid var(--ink); }
+
+/* About */
+.about { background: var(--yolk); }
+.about .wide { padding-block: clamp(4rem, 9vw, 7.5rem); }
+.about h3 { font-size: 1.375rem; font-weight: 500; }
+.about p { margin: .55rem 0 2.6rem; max-width: 25em; font-size: clamp(1.6rem, 3.3vw, 2.35rem); line-height: 1.24; font-weight: 600; letter-spacing: -.008em; text-wrap: pretty; }
+.about .pun { max-width: none; margin: clamp(3.5rem, 7vw, 5.5rem) 0 0; font-size: clamp(2.7rem, 8.3vw, 6.4rem); line-height: .95; letter-spacing: -.03em; text-wrap: balance; }
+
+footer { background: var(--ink); color: #fff6e3; }
+footer .wide { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 2rem; font-size: 1.0625rem; }
+footer a:focus-visible { outline-color: var(--yolk); }
+
+@media (max-width: 760px) {
+  body { font-size: 1.125rem; }
+  .counter .wide { flex-direction: column-reverse; align-items: stretch; }
+  .games { text-align: right; }
+  .said { min-height: 3.1em; align-items: flex-start; }
+  .buffet .wide, .sudoku .wide { grid-template-columns: minmax(0, 1fr); }
+  .buffet .words { padding-bottom: 0; }
+  .buffet .lead, .buffet .where { font-size: 1.25rem; }
+  .phones { min-height: 0; height: 116vw; }
+  .phones img:first-child { top: .5rem; }
+  .phones img:last-child { top: 5rem; }
+  .sudoku .grid { order: 2; max-width: 24rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .diner img { transform: none !important; } }
