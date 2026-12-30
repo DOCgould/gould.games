@@ -61,22 +61,8 @@ a:focus-visible, button:focus-visible { outline: 4px solid var(--ink); outline-o
 .phones img:first-child { left: 0; top: 4.5rem; z-index: 1; }
 .phones img:last-child { right: -5%; top: 9.5rem; }
 
-/* Sudoku */
-.sudoku { background: #fff; }
-.sudoku .wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(4rem, 9vw, 7.5rem); }
-.sudoku h2 { letter-spacing: -.025em; }
-.sudoku h2 span { display: block; line-height: .98; }
-.sudoku h2 span:nth-child(1) { font-size: clamp(1.6rem, 3.2vw, 2.4rem); font-weight: 500; }
-.sudoku h2 span:nth-child(2) { font-size: clamp(2.2rem, 4.8vw, 3.6rem); font-weight: 550; }
-.sudoku h2 span:nth-child(3) { font-size: clamp(3.1rem, 7.2vw, 5.4rem); }
-.sudoku h2 span:nth-child(4) { font-size: clamp(4.4rem, 11vw, 8.3rem); font-weight: 700; line-height: .9; margin-left: -.03em; }
-.sudoku p { margin-top: 1.6rem; max-width: 30rem; }
-.grid { display: grid; grid-template-columns: repeat(9, 1fr); border: 4px solid var(--ink); border-radius: 8px; overflow: hidden; container-type: inline-size; }
-.grid i { aspect-ratio: 1; display: grid; place-items: center; font-style: normal; font-weight: 550; font-size: 6.4cqw; line-height: 1; border: solid #cfc6b6; border-width: 0 1px 1px 0; }
-.grid i:nth-child(9n) { border-right: 0; }
-.grid i:nth-child(n+73) { border-bottom: 0; }
-.grid i:nth-child(9n+3), .grid i:nth-child(9n+6) { border-right: 3px solid var(--ink); }
-.grid i:nth-child(n+19):nth-child(-n+27), .grid i:nth-child(n+46):nth-child(-n+54) { border-bottom: 3px solid var(--ink); }
+/* Wizard Sudoku, on its night sky */
+.wizard { background-color: #1c1652; background-size: 5.5rem 5.5rem; background-image: linear-gradient(#f3dca01f 2px, transparent 2px), linear-gradient(90deg, #f3dca01f 2px, transparent 2px); }
 
 /* About */
 .about { background: var(--yolk); }
@@ -94,12 +80,11 @@ footer a:focus-visible { outline-color: var(--yolk); }
   .counter .wide { flex-direction: column-reverse; align-items: stretch; }
   .games { text-align: right; }
   .said { min-height: 3.1em; align-items: flex-start; }
-  .buffet .wide, .sudoku .wide { grid-template-columns: minmax(0, 1fr); }
+  .buffet .wide { grid-template-columns: minmax(0, 1fr); }
   .buffet .words { padding-bottom: 0; }
   .buffet .lead, .buffet .where { font-size: 1.25rem; }
   .phones { min-height: 0; height: 116vw; }
   .phones img:first-child { top: .5rem; }
   .phones img:last-child { top: 5rem; }
-  .sudoku .grid { order: 2; max-width: 24rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .diner img { transform: none !important; } }
