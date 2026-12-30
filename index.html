@@ -8,7 +8,8 @@
 <link rel="canonical" href="https://verygouldgames.com/">
 <meta property="og:title" content="Very Gould Games">
 <meta property="og:description" content="We all love a gould game. No ads.">
-<meta property="og:image" content="https://verygouldgames.com/art/banner.png">
+<meta property="og:image" content="https://verygouldgames.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://verygouldgames.com/">
 <meta name="theme-color" content="#c2e1ff">
 <link rel="icon" href="/art/1_happy.svg" type="image/svg+xml">
@@ -19,7 +20,7 @@
 <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="q" viewBox="0 0 10 10" width="10" height="10"><rect width="9.6" height="9.6" rx=".7"/><rect y="7.7" width="9.6" height="1.9" rx=".7" fill="#2a1c05" fill-opacity=".26"/><rect x="1.2" y="1.1" width="4.6" height="1.1" rx=".5" fill="#fff" fill-opacity=".42"/></symbol></svg>
 
 <header class="sign">
-  <nav aria-label="Page"><a href="#games">Games</a><a href="#about">About</a></nav>
+  <nav aria-label="Page"><a href="#buffet">Monster Buffet</a><a href="#wizard">Wizard Sudoku</a><a href="#about">About</a></nav>
   <h1 class="unseen">Very Gould Games</h1>
   <p class="very" aria-hidden="true">Very</p>
   <div class="row">
@@ -44,47 +45,71 @@
         <img src="/art/6_happy.svg" width="200" height="214" alt="">
       </button>
   </div>
-  <div class="counter">
+  <div class="counter" id="games">
     <div class="wide">
-      <p class="said" id="said" aria-live="polite">They're hungry, and that's our sign. Tap a monster.</p>
+      <ul class="menu">
+        <li><a href="#buffet"><img src="/art/buffet-icon.webp" width="256" height="256" alt=""><span>Monster<br>Buffet</span></a></li>
+        <li><a href="#wizard"><img src="/art/wizard-icon.webp" width="256" height="256" alt=""><span>Wizard<br>Sudoku</span></a></li>
+      </ul>
       <p class="games" aria-hidden="true">Games</p>
+      <p class="said" id="said" aria-live="polite">They're hungry, and that's our sign. Tap a monster.</p>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="buffet" id="games" aria-labelledby="buffet-name">
-    <div class="wide">
+  <section class="buffet" id="buffet" aria-labelledby="buffet-name">
+    <div class="wide top">
       <div class="words">
         <h2 id="buffet-name"><span>Mara Jade's</span> Monster Buffet</h2>
-        <p class="lead">Mara cooks. The monsters are hungry, and each one eats a single color. Send them round the plate in the right order and clear the whole dish.</p>
-        <p>There are 2,500 plates, from sushi to sisig. Every one can be won, and we have the mathematical proof. Really.</p>
-        <p>No ads, no purchases, no account. It plays offline.</p>
-        <!-- When it's out: <p class="where"><a href="https://play.google.com/store/apps/details?id=...">Get it on Google Play</a></p> -->
+        <p class="lead">Mara cooks. The monsters are hungry, and each one eats its own color. Send them round the plate in the right order and clear the whole dish.</p>
+        <p>There are 2,500 dishes, from sushi to sisig. Some come under a silver lid. Some monsters have two heads, the shy ones only go out holding hands, and there's always somebody the grumpy ones can't stand.</p>
+        <p>Every dish can be won, and we have the mathematical proof. Really.</p>
+        <!-- When it's out: <p class="where"><a href="https://play.google.com/store/apps/details?id=com.marajade.monsterbuffet">Get it on Google Play</a></p> -->
         <p class="where">Coming to Google Play</p>
+        <p class="free">No ads, no purchases, no account. It plays offline.</p>
       </div>
       <div class="phones">
-        <img src="/art/play.webp" width="720" height="1280" alt="A plate of pancit palabok made of colored cubes, with monsters waiting their turn below it">
-        <img src="/art/monsters.webp" width="720" height="1280" loading="lazy" alt="The monsters page: Rumbles, Forkley, Chopsy, Spoona and Slurpington, some in suits and some in barongs">
+        <img src="/art/buffet-halo-halo.webp" width="594" height="1056" alt="Halo-halo made of colored cubes, partly under a silver lid, with monsters riding round it">
+        <img src="/art/buffet-burger.webp" width="594" height="1056" loading="lazy" alt="A burger made of cubes, with four monsters eating at the counter">
       </div>
+    </div>
+    <div class="table">
+      <ul class="wide cast">
+        <li><img src="/art/1_dressed.svg" width="200" height="214" loading="lazy" alt=""><h3>Rumbles</h3><p>Eats only red. Tips the whole plate in at once.</p></li>
+        <li><img src="/art/2_dressed.svg" width="200" height="214" loading="lazy" alt=""><h3>Forkley</h3><p>Eats only orange, and only with a fork. Names the forks.</p></li>
+        <li><img src="/art/3_dressed.svg" width="200" height="214" loading="lazy" alt=""><h3>Chopsy</h3><p>Eats only yellow, with chopsticks. Has never dropped anything. Checks anyway.</p></li>
+        <li><img src="/art/4_dressed.svg" width="200" height="214" loading="lazy" alt=""><h3>Spoona</h3><p>Eats only green, one calm spoonful at a time. Do not rush Spoona.</p></li>
+        <li><img src="/art/6_dressed.svg" width="200" height="214" loading="lazy" alt=""><h3>Madame Hex</h3><p>Eats only purple. In charge. Nobody voted.</p></li>
+      </ul>
     </div>
   </section>
 
-  <section class="buffet wizard" id="wizard" aria-labelledby="wizard-name">
-    <div class="wide">
+  <section class="wizard" id="wizard" aria-labelledby="wizard-name">
+    <div class="wide top">
       <div class="words">
-        <h2 id="wizard-name"><span>Regular sudoku was already taken</span> Wizard Sudoku</h2>
+        <h2 id="wizard-name">Wizard Sudoku</h2>
         <p class="lead">Somewhere there's a book with the secret mathematics of the universe in it. Sudoku is how you read it.</p>
-        <p>Solve puzzles to win its pages, each with a spell or a curse, then cast them in duels against eighteen rivals, from Pascal to the Muses. Three volumes: Sudoku, Killer, and Greater Than Killer.</p>
-        <p>No ads, no purchases, no account. It plays offline.</p>
+        <p>You and your rival race on the same puzzle, and every right number hurts them. Beat them to win a page for your spellbook, then cast it in the next duel.</p>
         <!-- When it's out: <p class="where"><a href="https://play.google.com/store/apps/details?id=com.verygouldgames.wizardsudoku">Get it on Google Play</a></p> -->
         <p class="where">Coming to Google Play</p>
+        <p class="free">No ads, no purchases, no account. It plays offline.</p>
       </div>
-      <div class="phones">
-        <img src="/art/wizard-play.webp" width="720" height="1280" loading="lazy" alt="A Killer Sudoku duel against Archimedes, with four spells to cast below the board">
-        <img src="/art/wizard-spellbook.webp" width="720" height="1280" loading="lazy" alt="The spellbook: pages with a sun, a falling apple and a wave on them, four of them marked for the next duel">
-      </div>
+      <img class="hero" src="/art/wizard.webp" width="1000" height="860" alt="A wizard behind an open book with a sudoku glowing on its pages">
     </div>
+    <ol class="wide volumes">
+      <li><svg class="box" viewBox="0 0 126 126" aria-hidden="true"><rect x="3" y="3" width="120" height="120" class="paper"/><path d="M43 3v120M83 3v120M3 43h120M3 83h120" class="thin"/><text class="num" x="23" y="34">5</text><text class="num" x="103" y="34">8</text><text class="num" x="63" y="74">9</text><text class="num" x="23" y="114">7</text><text class="num" x="103" y="114">4</text><rect x="3" y="3" width="120" height="120" class="thick"/></svg><div><h3>Volume I: Sudoku</h3><p>Rows, columns and boxes.</p></div></li>
+      <li><svg class="box" viewBox="0 0 126 126" aria-hidden="true"><rect x="3" y="3" width="120" height="120" class="paper"/><path d="M43 3v120M83 3v120M3 43h120M3 83h120" class="thin"/><path class="cage" d="M8 8H38V78H8ZM48 8H118V38H48ZM48 48H118V78H48ZM8 88H118V118H8Z"/><rect x="6" y="5" width="9" height="12" class="paper"/><text class="sum" x="7" y="15">6</text><rect x="46" y="5" width="14" height="12" class="paper"/><text class="sum" x="47" y="15">11</text><rect x="46" y="45" width="14" height="12" class="paper"/><text class="sum" x="47" y="55">15</text><rect x="6" y="85" width="14" height="12" class="paper"/><text class="sum" x="7" y="95">13</text><text class="num" x="63" y="74">9</text><rect x="3" y="3" width="120" height="120" class="thick"/></svg><div><h3>Volume II: Killer</h3><p>Dashed cages that add up to a total.</p></div></li>
+      <li><svg class="box" viewBox="0 0 126 126" aria-hidden="true"><rect x="3" y="3" width="120" height="120" class="paper"/><path d="M43 3v120M83 3v120M3 43h120M3 83h120" class="thin"/><path class="cage" d="M8 8H38V78H8ZM48 8H118V38H48ZM48 48H118V78H48ZM8 88H118V118H8Z"/><rect x="6" y="85" width="14" height="12" class="paper"/><text class="sum" x="7" y="95">13</text><text class="num" x="103" y="114">4</text><g transform="translate(43 23) rotate(0)"><circle r="8" class="seal"/><path d="M3 -4L-3 0L3 4" class="mark"/></g><g transform="translate(43 63) rotate(0)"><circle r="8" class="seal"/><path d="M3 -4L-3 0L3 4" class="mark"/></g><g transform="translate(103 43) rotate(90)"><circle r="8" class="seal"/><path d="M3 -4L-3 0L3 4" class="mark"/></g><g transform="translate(83 83) rotate(-90)"><circle r="8" class="seal"/><path d="M3 -4L-3 0L3 4" class="mark"/></g><rect x="3" y="3" width="120" height="120" class="thick"/></svg><div><h3>Volume III: Greater Than Killer</h3><p>Many totals are hidden. The signs open toward the bigger cage.</p></div></li>
+    </ol>
+    <div class="strip" tabindex="0" role="group" aria-label="Pictures from Wizard Sudoku">
+      <figure><img src="/art/wizard-duel.webp" width="600" height="1067" loading="lazy" alt="A duel against Archimedes, with four spells below the board"><figcaption>Duel, and cast what you have learned</figcaption></figure>
+      <figure><img src="/art/wizard-lesson.webp" width="600" height="1067" loading="lazy" alt="A lesson about signs, with a position to work out"><figcaption>Each rival teaches you a trick first</figcaption></figure>
+      <figure><img src="/art/wizard-spellbook.webp" width="600" height="1067" loading="lazy" alt="The spellbook, with pages for Solar Flare, Falling Apple and Shock Wave"><figcaption>Win nineteen spells and curses</figcaption></figure>
+      <figure><img src="/art/wizard-character.webp" width="600" height="1067" loading="lazy" alt="A character with pink curls and an apple on top"><figcaption>Make your own character</figcaption></figure>
+    </div>
+    <p class="wide line">Eighteen rivals are waiting, from Pascal to the Muses.</p>
+    <div class="rivals" aria-hidden="true"><img src="/art/rival-pascal.webp" width="240" loading="lazy" alt=""><img src="/art/rival-hypatia.webp" width="240" loading="lazy" alt=""><img src="/art/rival-copernicus.webp" width="240" loading="lazy" alt=""><img src="/art/rival-artemisia.webp" width="240" loading="lazy" alt=""><img src="/art/rival-robonaut.webp" width="240" loading="lazy" alt=""><img src="/art/rival-chatelet.webp" width="240" loading="lazy" alt=""><img src="/art/rival-newton.webp" width="240" loading="lazy" alt=""><img src="/art/rival-archimedes.webp" width="240" loading="lazy" alt=""><img src="/art/rival-carroll.webp" width="240" loading="lazy" alt=""><img src="/art/rival-beethoven.webp" width="240" loading="lazy" alt=""><img src="/art/rival-urania.webp" width="240" loading="lazy" alt=""></div>
   </section>
 
   <section class="about" id="about" aria-labelledby="about-name">
